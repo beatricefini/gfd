@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Merge AR Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- A-Frame -->
+  <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+</head>
+<body>
+  <a-scene embedded vr-mode-ui="enabled: false" renderer="colorManagement: true">
+    
+    <!-- Luci -->
+    <a-entity light="type: ambient; intensity: 0.7"></a-entity>
+    <a-entity light="type: directional; intensity: 0.6" position="0 4 4"></a-entity>
+
+    <!-- Piano di riferimento -->
+    <a-plane position="0 0 0" rotation="-90 0 0" width="3" height="3" color="#777" opacity="0.2"></a-plane>
+
+    <!-- Container cubi -->
+    <a-entity id="pieces"></a-entity>
+
+    <!-- Camera -->
+    <a-entity camera position="0 1.6 3"></a-entity>
+  </a-scene>
+
+  <!-- Script principale -->
+  <script src="js/main.js"></script>
+</body>
+</html>
